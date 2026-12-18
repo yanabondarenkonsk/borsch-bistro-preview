@@ -471,6 +471,8 @@ h2 {
 .grocery h3 { font-weight: 500; font-size: clamp(1rem, calc(0.9rem + 0.4vw), 1.25rem); line-height: 1.25; }
 .grocery-card .price { font-size: 1rem; }
 .grocery-card .product-photo { aspect-ratio: 1.055; background: #8baec1; }
+.grocery-card .product-photo--cutout { background: transparent; object-fit: contain; }
+#milk .product-photo { background: var(--butter); }
 .grocery-card > .button { margin-block-start: 0.75rem; }
 
 .closing { text-align: center; }
