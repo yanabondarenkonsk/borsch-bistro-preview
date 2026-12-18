@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#91000F">
+  <meta name="description" content="Недельные наборы Borsch Bistro и продукты по отдельности. Новосибирск.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <title>Borsch Bistro — наборы на неделю</title>
+  <link rel="icon" type="image/svg+xml" href="assets/monogram.svg">
+  <link rel="preload" href="assets/fonts/prata-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/golos-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css?v=5">
+  <script src="site.js?v=2" type="module"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <nav class="main-nav" aria-label="Основное меню">
+        <a href="./?category=sets">Наборы</a>
+        <a href="./?category=all">Гастроном</a>
+        <a href="./#about">О бистро</a>
+      </nav>
+      <a class="brand" href="./" aria-label="Borsch Bistro — на главную">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-type" lang="en" translate="no" aria-hidden="true">BORSCH<br>BISTRO<small>delicatessen</small></span>
+      </a>
+      <div class="masthead-actions">
+        <a class="account-trigger" id="account-link" href="./?page=account" aria-label="Войти в личный кабинет">Войти</a>
+        <button class="cart-trigger" id="open-cart" type="button" aria-haspopup="dialog" aria-controls="cart" disabled>
+          <span class="bag-icon" aria-hidden="true"></span>
+          <span>Пакет <span id="cart-count">0</span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-stage">
+        <picture class="hero-picture">
+          <source media="(max-width: 46rem)" srcset="assets/hero-mobile.jpg">
+          <img src="assets/hero.jpg" alt="" width="941" height="402" fetchpriority="high">
+        </picture>
+        <div class="hero-copy">
+          <h1 id="hero-title">Оставь время <span>на жизнь.</span></h1>
+          <p>Всё вкусное к столу уже собрали. Борщ, фермерский хлеб, молоко и масло — отборные продукты в одной доставке.</p>
+          <a class="button button-butter" href="#sets">Выбрать набор</a>
+        </div>
+      </div>
+    </section>
+    <div class="category-band">
+      <nav class="shell categories" aria-label="Категории товаров">
+        <ul>
+          <li><a href="./?category=sets" data-category-link="sets">Наборы на неделю</a></li>
+          <li><a href="./?category=borsch" data-category-link="borsch">Борщ</a></li>
+          <li><a href="./?category=bread" data-category-link="bread">Хлеб</a></li>
+          <li><a href="./?category=milk" data-category-link="milk">Молоко</a></li>
+          <li><a href="./?category=bakery" data-category-link="bakery">Выпечка</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <header class="category-heading shell" id="category-heading" hidden>
+      <nav class="breadcrumbs" aria-label="Путь в каталоге">
+        <a href="./">Главная</a>
+        <a id="catalog-parent" href="./?category=all" hidden>Гастроном</a>
+      </nav>
+      <h1 id="category-title"></h1>
+      <p class="sample-label">Цены и составы в превью указаны для примера.</p>
+    </header>
+
+    <section class="weekly dark-on-cream" id="sets" aria-labelledby="sets-title">
+      <div class="shell">
+        <div class="section-intro">
+          <h2 id="sets-title">Неделя —<br>в одном пакете.</h2>
+          <div class="subscription-note">
+            <p>Выбери набор один раз. Он приедет раз в неделю в течение четырёх недель.</p>
+            <p class="sample-label">Цены для примера.</p>
+          </div>
+        </div>
+        <div class="set-grid">
+          <article class="set-card item" id="solo" data-item="solo" data-kind="set">
+            <img class="product-photo" src="assets/solo.jpg" alt="Набор «Соло» в жёлтом полосатом пакете" width="279" height="272" loading="lazy">
+            <div class="item-heading">
+              <div class="set-copy">
+                <h3 data-item-name>Соло</h3>
+                <p class="set-description">Для себя.</p>
+              </div>
+              <p class="price"><data value="1970">1&nbsp;970&nbsp;₽</data> <small>за неделю</small></p>
+            </div>
+            <details class="disclosure set-disclosure" data-hover-reveal>
+              <summary>
+                <span>Что входит</span>
+                <span class="disclosure-meta"><span class="item-count">2 позиции</span><span class="chevron" aria-hidden="true"></span></span>
+              </summary>
+              <div class="disclosure-panel">
+                <p class="sample-label">Пример состава</p>
+                <ul class="composition">
+                  <li><span>Борщ</span><span>1 порция</span></li>
+                  <li><span>Фермерский хлеб</span><span>1 шт.</span></li>
+                </ul>
+              </div>
+            </details>
+            <button type="button" class="button button-outline" data-add="solo" disabled>
+              <span data-button-label>В пакет</span><span class="button-plus" aria-hidden="true">+</span>
+            </button>
+          </article>
+          <article class="set-card item" id="duo" data-item="duo" data-kind="set">
+            <img class="product-photo" src="assets/duo.jpg" alt="Набор «Вдвоём» в голубом полосатом пакете" width="273" height="272" loading="lazy">
+            <div class="item-heading">
+              <div class="set-copy">
+                <h3 data-item-name>Вдвоём</h3>
+                <p class="set-description">Разделить вкусное.</p>
+              </div>
+              <p class="price"><data value="3940">3&nbsp;940&nbsp;₽</data> <small>за неделю</small></p>
+            </div>
+            <details class="disclosure set-disclosure" data-hover-reveal>
+              <summary>
+                <span>Что входит</span>
+                <span class="disclosure-meta"><span class="item-count">3 позиции</span><span class="chevron" aria-hidden="true"></span></span>
+              </summary>
+              <div class="disclosure-panel">
+                <p class="sample-label">Пример состава</p>
+                <ul class="composition">
+                  <li><span>Борщ</span><span>2 порции</span></li>
+                  <li><span>Фермерский хлеб</span><span>1 шт.</span></li>
+                  <li><span>Молоко</span><span>1 бутылка</span></li>
+                </ul>
+              </div>
+            </details>
+            <button type="button" class="button button-outline" data-add="duo" disabled>
+              <span data-button-label>В пакет</span><span class="button-plus" aria-hidden="true">+</span>
+            </button>
+          </article>
+          <article class="set-card item" id="family" data-item="family" data-kind="set">
+            <img class="product-photo" src="assets/family.jpg" alt="Набор «Всем за стол» в голубом и жёлтом полосатом пакете" width="279" height="272" loading="lazy">
+            <div class="item-heading">
+              <div class="set-copy">
+                <h3 data-item-name>Всем за стол</h3>
+                <p class="set-description">Для домашних.</p>
+              </div>
+              <p class="price"><data value="6400">6&nbsp;400&nbsp;₽</data> <small>за неделю</small></p>
+            </div>
+            <details class="disclosure set-disclosure" data-hover-reveal>
+              <summary>
+                <span>Что входит</span>
+                <span class="disclosure-meta"><span class="item-count">3 позиции</span><span class="chevron" aria-hidden="true"></span></span>
+              </summary>
+              <div class="disclosure-panel">
+                <p class="sample-label">Пример состава</p>
+                <ul class="composition">
+                  <li><span>Борщ</span><span>3 порции</span></li>
+                  <li><span>Фермерский хлеб</span><span>2 шт.</span></li>
+                  <li><span>Молоко</span><span>1 бутылка</span></li>
+                </ul>
+              </div>
+            </details>
+            <button type="button" class="button button-outline" data-add="family" disabled>
+              <span data-button-label>В пакет</span><span class="button-plus" aria-hidden="true">+</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="grocery" id="grocery" aria-labelledby="grocery-title">
+      <div class="shell">
+        <h2 id="grocery-title">А можно — по отдельности.</h2>
+        <div class="grocery-grid">
+          <article class="grocery-card item" id="borsch" data-item="borsch" data-kind="single" data-category="borsch">
+            <img class="product-photo" src="assets/borsch.jpg" alt="Борщ в голубой полосатой упаковке" width="203" height="192" loading="lazy">
+            <div class="item-heading"><h3 data-item-name>Борщ</h3><p class="price"><data value="490">490&nbsp;₽</data></p></div>
+            <button type="button" class="button button-outline" data-add="borsch" disabled><span data-button-label>В пакет</span><span class="button-plus" aria-hidden="true">+</span></button>
+          </article>
+          <article class="grocery-card item" id="bread" data-item="bread" data-kind="single" data-category="bread">
+            <img class="product-photo" src="assets/bread.jpg" alt="Фермерский хлеб в жёлтой полосатой упаковке" width="203" height="192" loading="lazy">
+            <div class="item-heading"><h3 data-item-name>Хлеб</h3><p class="price"><data value="320">320&nbsp;₽</data></p></div>
+            <button type="button" class="button button-outline" data-add="bread" disabled><span data-button-label>В пакет</span><span class="button-plus" aria-hidden="true">+</span></button>
+          </article>
+          <article class="grocery-card item" id="milk" data-item="milk" data-kind="single" data-category="milk">
+            <img class="product-photo" src="assets/milk.jpg" alt="Бутылка молока с голубой этикеткой" width="202" height="192" loading="lazy">
+            <div class="item-heading"><h3 data-item-name>Молоко</h3><p class="price"><data value="180">180&nbsp;₽</data></p></div>
+            <button type="button" class="button button-outline" data-add="milk" disabled><span data-button-label>В пакет</span><span class="button-plus" aria-hidden="true">+</span></button>
+          </article>
+          <article class="grocery-card item" id="croissant" data-item="croissant" data-kind="single" data-category="bakery">
+            <img class="product-photo" src="assets/croissant.jpg" alt="Круассан в жёлтой полосатой упаковке" width="202" height="192" loading="lazy">
+            <div class="item-heading"><h3 data-item-name>Круассан</h3><p class="price"><data value="220">220&nbsp;₽</data></p></div>
+            <button type="button" class="button button-outline" data-add="croissant" disabled><span data-button-label>В пакет</span><span class="button-plus" aria-hidden="true">+</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing dark-on-cream" id="about" aria-labelledby="closing-title">
+      <div class="shell">
+        <h2 id="closing-title">Сегодня по расписанию — поесть.</h2>
+        <p>Доставляем в Новосибирске в выбранный день и интервал.</p>
+        <a class="button button-red" href="#sets">Выбрать набор</a>
+      </div>
+    </section>
+
+    <section class="customer-view shell" id="account-view" aria-labelledby="account-title" hidden>
+      <div class="page-heading">
+        <a class="back-link" href="./">На главную</a>
+        <h1 id="account-title">Личный кабинет</h1>
+      </div>
+      <div class="account-shell">
+        <section class="panel" id="auth-panel" aria-labelledby="auth-title" hidden>
+          <h2 id="auth-title">Вход по телефону</h2>
+          <p>Тестовый вход. Используйте указанный номер и код из подсказки на экране.</p>
+          <form id="phone-form" class="form-stack">
+            <label class="field">Номер телефона
+              <input id="login-phone" type="tel" inputmode="tel" autocomplete="off" value="+7 000 000-00-00" required maxlength="20">
+            </label>
+            <p class="field-error" id="phone-error" role="alert" hidden></p>
+            <button type="submit" class="button button-red">Получить тестовый код</button>
+          </form>
+          <form id="code-form" class="form-stack" hidden>
+            <p class="form-hint">Тестовый код <strong id="example-code"></strong></p>
+            <label class="field">Код из шести цифр
+              <input id="login-code" type="text" inputmode="numeric" autocomplete="off" maxlength="6" required>
+            </label>
+            <p class="field-error" id="code-error" role="alert" hidden></p>
+            <div class="actions-row">
+              <button type="submit" class="button button-red">Войти</button>
+              <button type="button" id="edit-phone" class="text-button">Изменить номер</button>
+            </div>
+          </form>
+        </section>
+
+        <div class="account-dashboard" id="account-dashboard" hidden>
+          <section class="panel account-orders" aria-labelledby="subscriptions-title">
+            <h2 id="subscriptions-title">Подписки и заказы</h2>
+            <p id="subscriptions-empty">Здесь появятся оформленные подписки и график доставки.</p>
+            <div id="account-orders" class="orders-list"></div>
+            <p id="schedule-help" hidden>Если вы хотите изменить график доставки, свяжитесь с оператором по кнопке «Связаться с оператором».</p>
+            <div id="operator-contact" class="actions-row" hidden>
+              <a class="button button-outline" id="operator-link" target="_blank" rel="noopener noreferrer" hidden>Связаться с оператором</a>
+              <button class="button button-outline" id="operator-unavailable" type="button" disabled>Связаться с оператором</button>
+              <p class="form-hint" id="operator-hint">Для подключения кнопки нужен адрес мессенджера.</p>
+            </div>
+            <a class="button button-outline" href="./?category=sets">Выбрать набор</a>
+          </section>
+          <section class="panel" aria-labelledby="bonuses-title">
+            <h2 id="bonuses-title">Булочки</h2>
+            <p class="balance" id="bonus-balance"></p>
+            <p class="form-hint">Начисляем 5% за подписку. Со второй подписки булочками можно оплатить до 10% чека. 1 булочка = 1 ₽.</p>
+          </section>
+          <section class="panel" aria-labelledby="addresses-title">
+            <h2 id="addresses-title">Адреса доставки</h2>
+            <p class="form-hint">Новосибирск. Введите вымышленный адрес для проверки.</p>
+            <p id="addresses-empty">Сохранённых адресов пока нет.</p>
+            <ul id="account-addresses" class="address-list"></ul>
+            <form class="form-stack" id="address-form">
+              <label class="field">Улица, дом, квартира
+                <input name="address" required maxlength="200" autocomplete="off">
+              </label>
+              <p class="field-error" id="address-error" role="alert" hidden></p>
+              <button class="button button-outline" type="submit">Добавить адрес</button>
+            </form>
+          </section>
+        </div>
+        <section class="panel" id="profile-panel" aria-labelledby="profile-title" hidden>
+          <h2 id="profile-title">Профиль</h2>
+          <p class="form-hint">Для проверки впишите вымышленные имя и фамилию.</p>
+          <form id="profile-form" class="form-stack">
+            <div class="fields-row">
+              <label class="field">Имя <input name="givenName" required maxlength="70" autocomplete="off"></label>
+              <label class="field">Фамилия <input name="familyName" required maxlength="70" autocomplete="off"></label>
+            </div>
+            <div class="fields-row">
+              <label class="field">Отчество <span class="form-hint">по желанию</span>
+                <input name="middleName" maxlength="70" autocomplete="off">
+              </label>
+              <label class="field">Телефон <input id="profile-phone" type="tel" readonly></label>
+            </div>
+            <p class="field-error" id="profile-error" role="alert" hidden></p>
+            <div class="actions-row">
+              <button type="submit" class="button button-red" id="save-profile">Сохранить профиль</button>
+              <button type="button" class="text-button" id="sign-out">Выйти</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </section>
+
+    <section class="customer-view shell" id="checkout-view" aria-labelledby="checkout-title" hidden>
+      <div class="page-heading">
+        <a class="back-link" href="./?category=sets">К наборам</a>
+        <h1 id="checkout-title">Оформление заказа</h1>
+        <p>Тестовый заказ. Используйте вымышленные данные для проверки.</p>
+      </div>
+      <div class="panel" id="checkout-empty" hidden>
+        <h2>Пакет пока пуст</h2>
+        <a class="button button-red" href="./?category=sets">Выбрать набор</a>
+      </div>
+      <div class="checkout-grid" id="checkout-content" hidden>
+        <form id="checkout-form" class="checkout-form">
+          <section class="panel" aria-labelledby="checkout-address-title">
+            <h2 id="checkout-address-title">Адрес доставки</h2>
+            <p class="form-hint">Город доставки — Новосибирск.</p>
+            <label class="field" id="saved-address-field" hidden>Сохранённый адрес
+              <select name="savedAddress" id="saved-address"></select>
+            </label>
+            <div id="new-address-fields" class="form-stack">
+              <label class="field">Улица, дом, квартира
+                <input id="checkout-address" name="address" required maxlength="200" autocomplete="off">
+              </label>
+              <label class="checkbox"><input type="checkbox" name="saveAddress" checked><span>Сохранить адрес в кабинете</span></label>
+            </div>
+          </section>
+          <section class="panel" aria-labelledby="delivery-title">
+            <h2 id="delivery-title">График доставки</h2>
+            <p class="form-hint" id="delivery-caption"></p>
+            <div class="fields-row">
+              <div class="field">
+                <label for="delivery-day">День</label>
+                <select name="day" id="delivery-day" required>
+                  <option value="">Выберите день</option>
+                  <option value="5">Пятница</option>
+                  <option value="6">Суббота</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="delivery-slot">Время</label>
+                <select name="slot" id="delivery-slot" required disabled>
+                  <option value="">Сначала выберите день</option>
+                </select>
+              </div>
+            </div>
+            <ul id="delivery-dates" class="date-list" aria-live="polite"></ul>
+          </section>
+          <section class="panel" aria-labelledby="order-details-title">
+            <h2 id="order-details-title">Комментарий и связь</h2>
+            <label class="field">Оставить комментарий
+              <textarea name="comment" rows="3" maxlength="500" placeholder="Например, как найти вход…"></textarea>
+            </label>
+            <label class="checkbox"><input type="checkbox" name="call"><span>Хотите ли вы, чтобы оператор позвонил вам для подтверждения заказа?</span></label>
+            <label class="checkbox"><input type="checkbox" name="reminder"><span>Хотите ли вы, чтобы вам напомнили о доставке за день?</span></label>
+          </section>
+        </form>
+        <aside class="panel checkout-summary" aria-labelledby="payment-title">
+          <div class="summary-heading">
+            <h2 id="payment-title">К оплате</h2>
+            <button type="button" class="text-button" id="edit-checkout-cart">Изменить пакет</button>
+          </div>
+          <ul id="checkout-items" class="checkout-items"></ul>
+          <dl id="checkout-prices" class="cart-prices"></dl>
+          <label class="checkbox" id="redeem-field" hidden>
+            <input id="redeem-bonuses" type="checkbox" form="checkout-form" name="redeem">
+            <span id="redeem-label"></span>
+          </label>
+          <p class="form-hint" id="bonus-preview"></p>
+        </aside>
+        <div class="panel checkout-confirm">
+          <div>
+            <p class="form-hint">Итого по примерным ценам</p>
+            <p class="balance" id="checkout-payable" aria-live="polite"></p>
+          </div>
+          <button type="submit" class="button button-red checkout-submit" form="checkout-form">Оформить тестовый заказ</button>
+          <p class="field-error" id="checkout-error" role="alert" hidden></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="customer-view shell" id="receipt-view" aria-labelledby="receipt-title" hidden>
+      <div class="page-heading">
+        <h1 id="receipt-title">Тестовый заказ оформлен</h1>
+        <p id="receipt-message"></p>
+      </div>
+      <div class="account-shell">
+        <div class="panel" id="receipt-details"></div>
+        <div class="actions-row">
+          <a class="button button-red" href="./?page=account">В личный кабинет</a>
+          <a class="button button-outline" href="./">На главную</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <a class="brand footer-brand" href="./" aria-label="Borsch Bistro — на главную">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-type" lang="en" translate="no" aria-hidden="true">BORSCH<br>BISTRO<small>delicatessen</small></span>
+      </a>
+      <div class="footer-notes">
+        <p>Цены и составы указаны для примера.</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="cart" id="cart" aria-labelledby="cart-title">
+    <header class="cart-header">
+      <h2 id="cart-title">Пакет</h2>
+      <button id="close-cart" class="icon-button" type="button" aria-label="Закрыть пакет" autofocus><span class="close-icon" aria-hidden="true"></span></button>
+    </header>
+    <div class="cart-body">
+      <div class="cart-empty" id="cart-empty">
+        <p>Пакет пока пуст.</p>
+        <a class="button button-red" id="cart-go-to-sets" href="./?category=sets">Выбрать набор</a>
+      </div>
+      <div id="cart-filled" hidden>
+        <ul class="cart-items" id="cart-items"></ul>
+        <dl class="cart-prices">
+          <div id="cart-week-row" hidden><dt>Набор за неделю</dt><dd id="cart-week-price"></dd></div>
+          <div id="cart-subscription-row" hidden><dt>Подписка · 4 доставки</dt><dd id="cart-subscription-price"></dd></div>
+          <div id="cart-extras-row" hidden><dt>Отдельные товары · разово</dt><dd id="cart-extras-price"></dd></div>
+          <div class="cart-total"><dt>Итого</dt><dd id="cart-total"></dd></div>
+        </dl>
+        <p class="cart-note">Предварительный расчёт по примерным ценам.</p>
+        <a class="button button-red cart-checkout" href="./?page=checkout">Перейти к оформлению</a>
+      </div>
+      <p class="visually-hidden" id="cart-status" role="status"></p>
+    </div>
+  </dialog>
+  <p class="visually-hidden" id="status" role="status"></p>
+</body>
+</html>
